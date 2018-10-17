@@ -8,6 +8,6 @@ ___
 ___
 ## CanvasManager
 ___
-##SpriteObject
+## SpriteObject
 ___
-#HitableObject
+## HitableObject
