@@ -9,5 +9,5 @@ ___
 ## CanvasManager
 ___
 ##SpriteObject
-__
+___
 #HitableObject
